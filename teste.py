@@ -82,7 +82,7 @@ def processando_fila():
 
 _inicio    = 10 ** 13
 _quantidade = 1_000
-_n_partes  = 8
+_n_partes  = 3
 
 tamanho_parte = _quantidade // _n_partes  # 125 numeros por sub-intervalo
 
